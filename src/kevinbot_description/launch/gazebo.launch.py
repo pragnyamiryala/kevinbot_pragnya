@@ -22,7 +22,7 @@ def generate_launch_description():
         description="Absolute path to robot urdf file"
     )
 
-    world_name_arg = DeclareLaunchArgument(name="world_name", default_value="empty")
+    world_name_arg = DeclareLaunchArgument(name="world_name", default_value="small_house")
 
     world_path = PathJoinSubstitution([
             kevinbot_description,
@@ -70,12 +70,12 @@ def generate_launch_description():
         arguments=[
             "-topic", "robot_description",
             "-name", "kevinbot",
-            "-x", "0.0",  
-            "-y", "0.0",  
+            "-x", "1.5",  
+            "-y", "5.18",  
             "-z", "0.0",  
             "-R", "0.0", 
             "-P", "0.0",
-            "-Y", "0.0", 
+            "-Y", "1.57", 
         ],
     )
 

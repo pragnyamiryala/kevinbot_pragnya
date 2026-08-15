@@ -29,6 +29,9 @@ setup(
             'read_camera = kevinbot_scripts.read_camera:main',
             'detect_marker = kevinbot_scripts.detect_marker:main',
             'maze_solver = kevinbot_scripts.maze_solver:main',
+            'auto_dock_undock = kevinbot_scripts.auto_dock_undock:main',
+            'docking_with_patrolling = kevinbot_scripts.docking_with_patrolling:main',
+            'docking_with_battery = kevinbot_scripts.docking_with_battery:main',
         ],
     },
 )

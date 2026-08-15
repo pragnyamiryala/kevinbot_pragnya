@@ -6,13 +6,13 @@
     <max_step_size>0.01</max_step_size>
   </physics>
 
-    <!-- <model name='kevinbot_dock'>
+    <model name='kevinbot_dock'>
         <static>true</static>
         <include>
             <uri>model://kevinbot_dock</uri>
         </include>
         <pose frame=''>1.5 5.2 0 0 0 1.57</pose>
-    </model> -->
+    </model> 
 
     <model name='marker2'>
         <static>true</static>
